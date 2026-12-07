@@ -1,4 +1,4 @@
-Scratch-mcp-cli (v2.0)
+Scratch-mcp-cli (v1.0.0)
 
 
 
@@ -44,9 +44,9 @@ Installation
 
 
 
-1\. Download or clone this repository:https://github.com/ThePro880/Scratch-mcp-cli.git
+1\. Download or clone this repository:
 
-&#x20;  git clone 
+&#x20;  git clone https://github.com/ThePro880/Scratch-mcp-cli.git
 
 &#x20;  cd Scratch-mcp-cli
 
